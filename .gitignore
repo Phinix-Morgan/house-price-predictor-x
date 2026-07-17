@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.instance/
+.webassets-cache
+instance/
+.env
+*.db
+*.sqlite
+models/*
+!models/.gitkeep
+notebooks/.ipynb_checkpoints
