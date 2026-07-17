@@ -10,4 +10,4 @@ instance/
 *.sqlite
 models/*
 !models/.gitkeep
-notebooks/.ipynb_checkpoints
+notebooks/.ipynb_checkpoints!models/model.pkl
