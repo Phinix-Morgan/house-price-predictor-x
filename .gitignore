@@ -11,4 +11,5 @@ instance/
 models/*
 !models/.gitkeep
 notebooks/.ipynb_checkpoints
-!models/model.pkl
+!models/model.
+!models/metadata.json
